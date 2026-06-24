@@ -1,0 +1,4 @@
+Logout Clicked
+Username: standard_user
+Current URL: https://www.saucedemo.com/
+Logout Validation Passed

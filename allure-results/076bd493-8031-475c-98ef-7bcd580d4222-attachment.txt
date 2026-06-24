@@ -1,0 +1,12 @@
+Step 1 : Login
+Step 2 : Add Products
+Products Loaded
+Product 6Added
+Product 3Added
+Product 1Added
+Product 4Added
+Cart Count Before Reset : 4
+Step 3 : Open Menu
+Step 4 : Reset App State
+Cart Count After Reset : 0
+TEST CASE 10 PASSED

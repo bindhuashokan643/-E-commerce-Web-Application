@@ -1,0 +1,2 @@
+Cart Icon Visible
+TC04 Passed

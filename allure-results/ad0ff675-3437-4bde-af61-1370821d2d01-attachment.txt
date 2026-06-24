@@ -1,0 +1,8 @@
+Products Loaded
+Product 2Added
+Product 4Added
+Product 3Added
+Product 5Added
+Proceeding To Checkout
+Screenshot Captured
+Confirmation Message : Thank you for your order!

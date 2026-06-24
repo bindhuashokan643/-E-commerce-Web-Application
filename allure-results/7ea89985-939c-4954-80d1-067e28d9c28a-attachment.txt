@@ -1,0 +1,5 @@
+Current URL:  https://www.saucedemo.com/
+Error msg:  Epic sadface: Sorry, this user has been locked out.
+locked user validation passed
+Username:  locked_out_user
+Current URL:  https://www.saucedemo.com/

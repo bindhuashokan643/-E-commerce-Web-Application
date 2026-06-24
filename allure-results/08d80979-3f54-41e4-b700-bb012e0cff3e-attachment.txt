@@ -1,0 +1,11 @@
+Login Successful
+https://www.saucedemo.com/inventory.html
+Adding Product
+Products Loaded
+Product 4Added
+Product 3Added
+Product 5Added
+Product 6Added
+Opening Cart
+Cart Count : 4
+Cart Page Title : Your Cart

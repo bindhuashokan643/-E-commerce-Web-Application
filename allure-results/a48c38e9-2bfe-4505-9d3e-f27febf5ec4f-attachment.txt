@@ -1,0 +1,12 @@
+Products Loaded
+Product 6Added
+Product 4Added
+Product 1Added
+Product 3Added
+
+Products In Cart
+Test.allTheThings() T-Shirt (Red) --> $15.99
+Sauce Labs Fleece Jacket --> $49.99
+Sauce Labs Backpack --> $29.99
+Sauce Labs Bolt T-Shirt --> $15.99
+Cart items and their respective details matched

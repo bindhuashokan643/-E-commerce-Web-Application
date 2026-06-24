@@ -1,0 +1,12 @@
+
+Selected Products
+
+Product Name : Sauce Labs Onesie
+Product Price: $7.99
+Product Name : Sauce Labs Backpack
+Product Price: $29.99
+Product Name : Sauce Labs Fleece Jacket
+Product Price: $49.99
+Product Name : Sauce Labs Bike Light
+Product Price: $9.99
+Product data are displayed
