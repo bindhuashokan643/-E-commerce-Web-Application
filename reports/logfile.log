@@ -1877,3 +1877,186 @@ Stacktrace:
 2026-06-24 16:01:36,561 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
 2026-06-24 16:01:36,561 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
 2026-06-24 16:01:36,561 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:01:08,935 - INFO - standard_user Login Successful
+2026-06-24 21:01:11,335 - INFO - ====== WebDriver manager ======
+2026-06-24 21:01:12,679 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:01:26,869 - INFO - locked_out_user Login Failed
+2026-06-24 21:01:26,869 - INFO - locked_out_user Login Failed
+2026-06-24 21:01:31,345 - INFO - ====== WebDriver manager ======
+2026-06-24 21:01:31,345 - INFO - ====== WebDriver manager ======
+2026-06-24 21:01:32,645 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:01:32,645 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:01:46,804 - INFO - problem_user Login Successful
+2026-06-24 21:01:46,804 - INFO - problem_user Login Successful
+2026-06-24 21:01:46,804 - INFO - problem_user Login Successful
+2026-06-24 21:01:49,220 - INFO - ====== WebDriver manager ======
+2026-06-24 21:01:49,220 - INFO - ====== WebDriver manager ======
+2026-06-24 21:01:49,220 - INFO - ====== WebDriver manager ======
+2026-06-24 21:01:50,516 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:01:50,516 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:01:50,516 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:09,529 - INFO - performance_glitch_user Login Successful
+2026-06-24 21:02:09,529 - INFO - performance_glitch_user Login Successful
+2026-06-24 21:02:09,529 - INFO - performance_glitch_user Login Successful
+2026-06-24 21:02:09,529 - INFO - performance_glitch_user Login Successful
+2026-06-24 21:02:11,956 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:11,956 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:11,956 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:11,956 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:13,279 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:13,279 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:13,279 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:13,279 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:27,464 - INFO - error_user Login Successful
+2026-06-24 21:02:27,464 - INFO - error_user Login Successful
+2026-06-24 21:02:27,464 - INFO - error_user Login Successful
+2026-06-24 21:02:27,464 - INFO - error_user Login Successful
+2026-06-24 21:02:27,464 - INFO - error_user Login Successful
+2026-06-24 21:02:29,858 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:29,858 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:29,858 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:29,858 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:29,858 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:31,218 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:31,218 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:31,218 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:31,218 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:31,218 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:45,480 - INFO - visual_user Login Successful
+2026-06-24 21:02:45,480 - INFO - visual_user Login Successful
+2026-06-24 21:02:45,480 - INFO - visual_user Login Successful
+2026-06-24 21:02:45,480 - INFO - visual_user Login Successful
+2026-06-24 21:02:45,480 - INFO - visual_user Login Successful
+2026-06-24 21:02:45,480 - INFO - visual_user Login Successful
+2026-06-24 21:02:47,865 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:47,865 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:47,865 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:47,865 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:47,865 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:47,865 - INFO - ====== WebDriver manager ======
+2026-06-24 21:02:49,398 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:49,398 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:49,398 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:49,398 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:49,398 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:02:49,398 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:05,855 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:05,855 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:05,855 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:05,855 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:05,855 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:05,855 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:07,240 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:07,240 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:07,240 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:07,240 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:07,240 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:07,240 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:23,942 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:23,942 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:23,942 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:23,942 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:23,942 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:23,942 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:25,294 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:25,294 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:25,294 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:25,294 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:25,294 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:25,294 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:42,035 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:42,035 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:42,035 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:42,035 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:42,035 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:42,035 - INFO - ====== WebDriver manager ======
+2026-06-24 21:03:43,403 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:43,403 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:43,403 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:43,403 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:43,403 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:03:43,403 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:01,467 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:01,467 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:01,467 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:01,467 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:01,467 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:01,467 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:02,767 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:02,767 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:02,767 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:02,767 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:02,767 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:02,767 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:12,033 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:12,033 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:12,033 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:12,033 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:12,033 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:12,033 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:13,414 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:13,414 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:13,414 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:13,414 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:13,414 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:13,414 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:30,408 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:30,408 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:30,408 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:30,408 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:30,408 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:30,408 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:31,781 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:31,781 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:31,781 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:31,781 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:31,781 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:31,781 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:53,255 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:53,255 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:53,255 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:53,255 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:53,255 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:53,255 - INFO - ====== WebDriver manager ======
+2026-06-24 21:04:54,509 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:54,509 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:54,509 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:54,509 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:54,509 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:04:54,509 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:17,913 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:17,913 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:17,913 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:17,913 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:17,913 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:17,913 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:19,256 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:19,256 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:19,256 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:19,256 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:19,256 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:19,256 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:51,015 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:51,015 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:51,015 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:51,015 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:51,015 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:51,015 - INFO - ====== WebDriver manager ======
+2026-06-24 21:05:52,371 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:52,371 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:52,371 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:52,371 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:52,371 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:05:52,371 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:06:03,116 - INFO - ====== WebDriver manager ======
+2026-06-24 21:06:03,116 - INFO - ====== WebDriver manager ======
+2026-06-24 21:06:03,116 - INFO - ====== WebDriver manager ======
+2026-06-24 21:06:03,116 - INFO - ====== WebDriver manager ======
+2026-06-24 21:06:03,116 - INFO - ====== WebDriver manager ======
+2026-06-24 21:06:03,116 - INFO - ====== WebDriver manager ======
+2026-06-24 21:06:04,500 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:06:04,500 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:06:04,500 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:06:04,500 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:06:04,500 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-24 21:06:04,500 - INFO - Driver [C:\Users\Rishu\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
